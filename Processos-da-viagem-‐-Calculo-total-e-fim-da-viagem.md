@@ -18,20 +18,22 @@ Para corrigir, o sistema ajusta automaticamente o valor de R$ 8,00/km (definido 
 #  Viagem Finalizada e Cálculo do Salário do Motorista
 Após a conclusão da viagem, o sistema calculará o pagamento do motorista considerando:
 
+- Salário fixo proposto pela empresa
 - R$ 200 por dia trabalhado.
 - R$ 35 por dia de Vale-Refeição (VR).
 - R$ 50 extra caso o motorista tenha limpado o ônibus antes da viagem.
 - R$ 35 adicionais para lavagem das capas dos bancos (caso necessário).
 
-O pagamento do motorista é sempre realizado após a viagem ser concluída.
+O pagamento do motorista é sempre realizado após a viagem ser concluída, mas isso varia de acordo com cada motorista, pois, alguns preferem receber no final do mês junto com o salário fixo, e outros após a viagem.
 
 # Custos Previstos e Não Previstos
-Custos Não Previstos
+Caso haja algum imprevisto antes ou durante a viagem, como
 Quebra do veículo:
 Se o ônibus apresentar problemas mecânicos, o motorista tentará resolver.
 Caso não consiga, um mecânico será acionado, e a empresa cobre os custos.
 Se o veículo não for consertado a tempo, um ônibus reserva ou uma empresa parceira realizará o transporte.
 Custos Previstos
+
 Manutenção periódica:
 A cada 35 mil km os ônibus passam por uma revisão completa.
 
