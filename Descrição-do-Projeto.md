@@ -1,12 +1,13 @@
 # Tema do Projeto
 O projeto visa o desenvolvimento de um sistema de gerenciamento de viagens para empresas de turismo. O objetivo principal é fornecer uma plataforma centralizada para o gerenciamento eficiente de motoristas, viagens, orçamentos e salários. O sistema será composto por módulos que permitem:
 
-Cadastro de motoristas e viagens: Acompanhamento de informações detalhadas sobre motoristas e viagens realizadas ou agendadas.
-Controle financeiro: Gestão de receitas e despesas associadas às viagens, com a inclusão de custos operacionais como combustível e pedágios.
-Orçamentos: Geração automática de orçamentos para viagens, com a possibilidade de criar propostas para os clientes.
-Cálculo de salários: Sistema para calcular o salário dos motoristas de acordo com diferentes formas de pagamento (fixo, comissão ou por quilômetro rodado).
-Notificações via SMS: Envio de informações sobre viagens confirmadas para os motoristas.
-Esse sistema tem como objetivo reduzir erros operacionais, melhorar o controle financeiro e otimizar o processo de comunicação e gerenciamento de recursos dentro das empresas de turismo. A aplicação será construída utilizando as tecnologias React (para o frontend), NestJS (para o backend) e MySQL (para o banco de dados), e contará com a integração do serviço de envio de SMS via Twilio.
+* Cadastro de motoristas e viagens: Acompanhamento de informações detalhadas sobre motoristas e viagens realizadas ou agendadas.
+* Controle financeiro: Gestão de receitas e despesas associadas às viagens, com a inclusão de custos operacionais como combustível e pedágios.
+* Orçamentos: Geração automática de orçamentos para viagens, com a possibilidade de criar propostas para os clientes.
+* Cálculo de salários: Sistema para calcular o salário dos motoristas de acordo com diferentes formas de pagamento (fixo, comissão ou por quilômetro rodado).
+* Notificações via email: Envio de informações sobre viagens confirmadas para os motoristas.
+
+ Esse sistema tem como objetivo reduzir erros operacionais, melhorar o controle financeiro e otimizar o processo de comunicação e gerenciamento de recursos dentro das empresas de turismo. A aplicação será construída utilizando as tecnologias React (para o frontend), NestJS (para o backend) e MySQL (para o banco de dados).
 
 
 
