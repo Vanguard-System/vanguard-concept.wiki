@@ -94,7 +94,7 @@
 
 ### Requisitos Não Funcionais (RNF)
 * RNF01: Cálculos devem ser em tempo real e precisos.
-* RNF02: Geração do relatório não deve exceder 3 segundos.
+* RNF02: Geração do relatório não deve exceder 5 segundos.
 * RNF03: Os PDFs devem estar prontos para envio e com layout profissional.
 
 ---
@@ -102,12 +102,11 @@
 ## Módulo de Envio de SMS
 
 ### Requisitos Funcionais (RF)
-* RF01: O sistema deve enviar SMS com informações de viagens agendadas para motoristas.
-* RF02: Deve integrar com serviços externos como Twilio.
-* RF03: Deve permitir agendamento de envios.
+* RF01: O sistema deve enviar Email com informações de viagens agendadas para motoristas.
+* RF02: Deve permitir agendamento de envios.
 
 ### Requisitos Não Funcionais (RNF)
-* RNF01: A entrega da mensagem deve ocorrer em até 5 segundos.
+* RNF01: O envio da requisição não deve atrasar o fluxo principal da API.
 * RNF02: O envio deve seguir diretrizes de segurança e privacidade de dados.
 
 ---
