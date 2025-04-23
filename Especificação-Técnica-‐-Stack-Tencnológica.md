@@ -35,7 +35,6 @@ Justificativa para a escolha:
 ### Backend (NestJS)
 * TypeORM: Framework ORM (Object-Relational Mapping) para trabalhar com bancos de dados relacionais como o MySQL. Ele facilita a comunicação entre a aplicação e o banco de dados, tornando as operações de leitura e escrita mais simples e seguras.
 * JWT (JSON Web Tokens): Biblioteca para autenticação e autorização no sistema, permitindo que os usuários (empresas) se autentiquem de forma segura e acessem os dados específicos de sua própria conta.
-* Twilio SDK: Biblioteca para enviar notificações por SMS aos motoristas, informando sobre viagens confirmadas.
 * class-validator: Biblioteca para validação de dados de entrada, garantindo que os dados enviados para a aplicação (como informações de viagens e motoristas) estejam no formato correto antes de serem processados.
 * BcryptJS: Biblioteca para criptografia de senhas dos usuários (empresas e motoristas), garantindo a segurança das credenciais de acesso.
 
