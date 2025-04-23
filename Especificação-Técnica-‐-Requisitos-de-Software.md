@@ -50,33 +50,44 @@
 ### Requisitos Funcionais (RF)
 * RF01: Deve permitir criação de orçamentos com origem, destino, data, cliente, tipo de veículo e motorista.
 * RF02: Deve calcular automaticamente os custos operacionais (combustível, pedágios, etc.) com base na distância e tipo de veículo.
-* RF03: Deve incluir 7% extra de quilometragem para deslocamento urbano.
-* RF04: Deve calcular o custo do diesel e validar se está abaixo de 30% do valor da viagem.
-* RF05: Caso ultrapasse 30%, o valor do km deve ser ajustado automaticamente.
+* RF03: Deve incluir quilometragem adicional para deslocamento urbano.
+  - RF03.1: A quilometragem adicional deve corresponder a 7% do total da distância calculada.
+* RF04: Deve calcular o custo do diesel e validar em relação ao valor da viagem.
+  - RF04.1: O custo do diesel não deve ultrapassar 30% do valor total da viagem.
+* RF05: Caso o custo do diesel ultrapasse uma porcentagem, o valor do km deve ser ajustado automaticamente.
+  - RF05.1: A porcentagem a ser calculada deve ser 30% da viagem.
 * RF06: Deve permitir reajuste manual dos valores calculados.
-* RF07: Deve estimar o lucro com base nos custos e valor cobrado.
+* RF07: Deve estimar o lucro com base nos custos operacionais e no valor cobrado.
 * RF08: Deve permitir registrar custos imprevistos e associá-los à viagem.
-* RF09: Deve gerar PDFs dos orçamentos com todos os dados (custos, impostos, lucro) para envio ao cliente.
+* RF09: Deve gerar PDFs dos orçamentos com todos os dados relevantes:
+  - Custos operacionais
+  - Impostos aplicáveis
+  - Lucro estimado
 * RF10: Orçamentos confirmados devem ser automaticamente vinculados a uma viagem.
 
 ### Requisitos Não Funcionais (RNF)
 * RNF01: Todos os cálculos devem ocorrer em tempo real (menos de 2 segundos).
 * RNF02: PDFs devem ser gerados com qualidade gráfica e sem erros de formatação.
-* RNF03: Valores de cálculo devem ser pegos via Apis.
+* RNF03: Valores de cálculo devem ser obtidos via APIs.
 * RNF04: O sistema deve manter logs de alterações manuais em orçamentos e custos.
-* RNF05: PDFs devem ser armazenados com controle de versão e segurança.
+* RNF05: PDFs devem ser armazenados com:
+  - Controle de versão
+  - Segurança (criptografia e acesso controlado)
 
 ---
 
 ## Módulo de Cálculo de Salários dos Motoristas
 
 ### Requisitos Funcionais (RF)
-* RF01: O sistema deve calcular salários com base no tipo de pagamento: fixo, comissão ou por km rodado.
-* RF02: Deve aplicar regras específicas:
-  - R$ 200 por diária
-  - R$ 35 de vale-refeição por dia
-  - R$ 50 por limpeza de ônibus
-  - R$ 35 por lavagem de capa de banco
+* RF01: O sistema deve calcular salários com base no tipo de pagamento:
+  - Fixo
+  - Comissão
+  - Por km rodado
+* RF02: O sistema deve aplicar regras específicas ao cálculo:
+  - RF02.1: R$ 200 por diária
+  - RF02.2: R$ 35 de vale-refeição por dia
+  - RF02.3: R$ 50 por limpeza de ônibus
+  - RF02.4: R$ 35 por lavagem de capa de banco
 * RF03: Deve permitir edições manuais e inserção de bônus ou ajustes.
 * RF04: Deve gerar relatórios mensais com detalhamento de cada viagem.
 * RF05: Deve gerar PDF do holerite com dados detalhados por viagem.
@@ -120,4 +131,3 @@
 ### Requisitos Não Funcionais (RNF)
 * RNF01: As operações devem ter tempo de resposta inferior a 3 segundos.
 * RNF02: O banco de dados deve ser escalável horizontalmente.
-
