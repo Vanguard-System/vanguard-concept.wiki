@@ -1,4 +1,4 @@
-### 📅 Cronograma Ajustado (Julho a Dezembro)
+### 📅 Cronograma Vanguard (Julho a Dezembro)
 
 | Mês        | Atividades Principais                                                                                   | Período (Data Início - Data Fim)   |
 |------------|----------------------------------------------------------------------------------------------------------|------------------------------------|
