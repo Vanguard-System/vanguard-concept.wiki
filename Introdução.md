@@ -23,11 +23,8 @@ O impacto positivo de um sistema desse tipo não se limita à redução de custo
 
 
 # Objetivos
-## Objetivo Principal
-Desenvolver um sistema de gerenciamento de viagens para empresas de turismo, com funcionalidades que permitam o cadastro de motoristas e viagens, controle financeiro automatizado, geração de orçamentos e cálculo de salários de motoristas, com integração para envio de notificações via SMS.
+## Objetivo principal:
+Desenvolver uma solução tecnológica que possibilite a gestão centralizada de uma empresa de turismo, automatizando os processos de criação de orçamentos, controle de viagens, cálculo de custos e remuneração de motoristas, de forma a tornar a operação mais eficiente e confiável.
 
-## Objetivos Secundários
-Criar um módulo de orçamentos para calcular e gerar propostas automáticas para os clientes.
-Implementar um sistema de cálculo de salários para motoristas, considerando diferentes métodos de pagamento (salário fixo, comissão ou por quilômetro rodado).
-Melhorar a comunicação com os motoristas, enviando notificações via SMS sobre viagens agendadas.
-Gerar relatórios financeiros detalhados, com informações sobre receitas, despesas e lucros.
+## Objetivos secundários:
+O sistema busca eliminar falhas comuns relacionadas à agenda e organização de viagens, reduzir o tempo gasto com tarefas manuais e minimizar erros nos cálculos financeiros. Além disso, pretende oferecer maior controle e transparência nos pagamentos aos motoristas, com a possibilidade de configurar diferentes formas de remuneração. A solução também visa melhorar a comunicação entre a empresa e os motoristas por meio de notificações automáticas, facilitar a geração e envio de documentos como orçamentos e holerites em PDF, além de centralizar o histórico de viagens e pagamentos, promovendo maior clareza na gestão e tomada de decisões.
