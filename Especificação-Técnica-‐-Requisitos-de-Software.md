@@ -38,9 +38,9 @@
 * RF02: Deve permitir o cadastro de veículos, com modelo, placa, capacidade e motorista associado.
 * RF03: Motoristas e carros devem poder ser editados e excluídos, com controle de histórico.
 * RF04: O sistema deve associar motoristas a carros em viagens agendadas.
+* RNF05: Deve validar CPF e placa do carro.
 
 ### Requisitos Não Funcionais (RNF)
-* RNF01: Deve validar CPF e placa do carro.
 * RNF02: Operações de cadastro/edição devem ser concluídas em até 5 segundos.
 
 ---
@@ -83,11 +83,7 @@
   - Fixo
   - Comissão
   - Por km rodado
-* RF02: O sistema deve aplicar regras específicas ao cálculo:
-  - RF02.1: R$ 200 por diária
-  - RF02.2: R$ 35 de vale-refeição por dia
-  - RF02.3: R$ 50 por limpeza de ônibus
-  - RF02.4: R$ 35 por lavagem de capa de banco
+* RF02: O sistema deve permitir que o usuário configure os valores utilizados no cálculo de custos operacionais, como diária, vale-refeição, limpeza de ônibus e lavagem de capa de banco, aplicando esses valores automaticamente conforme as regras definidas.
 * RF03: Deve permitir edições manuais e inserção de bônus ou ajustes.
 * RF04: Deve gerar relatórios mensais com detalhamento de cada viagem.
 * RF05: Deve gerar PDF do holerite com dados detalhados por viagem.
