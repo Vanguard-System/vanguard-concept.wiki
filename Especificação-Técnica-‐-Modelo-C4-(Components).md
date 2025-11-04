@@ -1,1 +1,1 @@
-![componentes-Página-1 drawio (2)](https://github.com/user-attachments/assets/aac64ed6-1fc6-4fe1-83cd-2d7653a119c1)
+![componentes-Página-1](https://github.com/user-attachments/assets/1b564a03-dd27-4bb1-ba7b-db20124b6d8f)
