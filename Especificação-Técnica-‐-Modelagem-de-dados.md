@@ -1,1 +1,1 @@
-![Editor _ Mermaid Chart-2025-06-03-190556](https://github.com/user-attachments/assets/a027d1d6-9956-4e2e-87da-00d207b4fdba)
+<img width="2302" height="3854" alt="Untitled diagram-2025-11-04-150823" src="https://github.com/user-attachments/assets/d66dbd0e-cc42-415e-a2e8-648d97c84e1b" />
