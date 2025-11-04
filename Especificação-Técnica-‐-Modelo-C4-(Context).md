@@ -1,1 +1,1 @@
-![image](https://github.com/user-attachments/assets/abb54222-b164-4cd6-a002-60c44fd5e333)
+![componentes-Página-2](https://github.com/user-attachments/assets/f54cda5e-d03e-4b5f-8a8f-6c31595b5b68)
