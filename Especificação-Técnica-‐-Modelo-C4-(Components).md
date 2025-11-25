@@ -1,1 +1,1 @@
-![componentes-Página-1](https://github.com/user-attachments/assets/1b564a03-dd27-4bb1-ba7b-db20124b6d8f)
+<img width="971" height="756" alt="image" src="https://github.com/user-attachments/assets/14935ace-b9fd-4042-a0f6-1fb51079334e" />
